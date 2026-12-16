@@ -1,0 +1,6 @@
+{
+  "name": "Pheran",
+  "description": "Offline video player for Android with a frosted-glass interface, playlists, bookmarks, subtitles, PiP, and App Lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
